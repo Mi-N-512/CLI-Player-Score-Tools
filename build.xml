@@ -1,0 +1,9 @@
+<project name="combined-exercises" default="compile">
+  <target name="compile">
+    <mkdir dir="build/classes"/>
+    <javac destdir="build/classes" includeantruntime="false" encoding="UTF-8" source="8" target="8">
+      <src path="components"/><include name="**/src/**/*.java"/>
+    </javac>
+    <copy todir="build/classes"><fileset dir="components" includes="**/src/**/*.png,**/src/**/*.jpg"/></copy>
+  </target>
+</project>
